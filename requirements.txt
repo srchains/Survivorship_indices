@@ -1,0 +1,4 @@
+pandas>=2.2.0
+pdfplumber
+camelot-py[cv]  # optional – remove if you never need the fallback
+requests
